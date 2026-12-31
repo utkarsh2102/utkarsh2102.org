@@ -1,5 +1,5 @@
 +++
-date = "2026-11-10 11:11:11 +0530"
+date = "2026-10-30 11:11:11 +0530"
 title = "FOSS Activities in October 2026"
 slug = "foss-in-oct-26"
 images = [
